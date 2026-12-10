@@ -1,4 +1,4 @@
-# Adaptive Cruise Control with Simulink and Stateflow
+# Simple Cruise Control with Simulink and Stateflow
 
 A MATLAB/Simulink project developed for a practical control systems lab. The project models a vehicle following a lead vehicle, combines Stateflow supervisory logic with a proportional-derivative (PD) controller, and evaluates distance tracking, speed tracking, fault handling, and collision detection.
 
